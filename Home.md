@@ -5,4 +5,4 @@ Welcome to the FaceDetected wiki! Following are some nice articles which helped 
 1. [基于树莓派和Tensowflow的物体识别-brain](http://blog.just4fun.site/raspberrypi-tensowflow-robot.html)
 1. [基于树莓派和Tensorflow的无人机物体识别搭建](http://tensordata.cn/t/tensorflow/88)
 1. [使用树莓派进行简易人脸识别](http://shumeipai.nxez.com/2017/03/16/raspberry-pi-face-recognition-system.html)
-1. [https://www.zhihu.com/question/27790364](https://www.zhihu.com/question/27790364)
+1. [如何通过人工神经网络实现图像识别?](https://www.zhihu.com/question/27790364)
